@@ -114,3 +114,25 @@ chains:
         address:
           - 0x8cd16b62E170Ee0bA83D80e1F80E6085367e2aef
         start_block: 23779056
+
+  - id: 480 # worldchain
+    start_block: 0
+    contracts:
+      - name: Morpho
+        address:
+          - 0xE741BC7c34758b4caE05062794E8Ae24978AF432
+        start_block: 9025669
+      - name: MetaMorphoFactory
+        address:
+          - 0x4DBB3a642a2146d5413750Cca3647086D9ba5F12
+        start_block: 9025733
+      - name: MetaMorpho
+        start_block: 9025733
+      - name: AdaptiveCurveIRM
+        address:
+          - 0x34E99D604751a72cF8d0CFDf87069292d82De472
+        start_block: 9025669
+      - name: PreLiquidationFactory
+        address:
+          - 0xe3cE2051a24e58DBFC0eFBe4c2d9e89c5eAe4695
+        start_block: 10273494
